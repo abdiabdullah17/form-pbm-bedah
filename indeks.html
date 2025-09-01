@@ -1,0 +1,123 @@
+<form id="laporanForm" action="https://script.google.com/macros/s/AKfycbxVZK0OkomBA-4jjvK2xWbodyAj6_Vge4affTwVqG3KpvWHQ2iVZz9yJZsYqZWvGArY/exec" method="post" autocomplete="off" spellcheck="false" style="max-width:900px; margin:auto; background:rgba(32,58,67,0.85); padding:30px 40px; border-radius:15px; box-shadow:0 0 20px rgba(244,67,54,0.6); border:2px solid #f44336; font-family: 'Roboto', sans-serif; color:#e0e6f0;">
+    <h1 style="text-align:center; color:#f44336; text-shadow:0 0 5px rgba(244,67,54,0.7); font-weight:700; letter-spacing:2px; margin-bottom:30px; font-size:2.8rem;">Laporan PBM Bedah FK UHO</h1>
+
+    <!-- Identitas Coass -->
+    <label for="namaCoass" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Nama Coass / NIM</label>
+    <input type="text" id="namaCoass" name="namaCoass" required placeholder="Masukkan nama Coass / NIM" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+
+    <label for="divisi" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Divisi</label>
+    <input type="text" id="divisi" name="divisi" required placeholder="Masukkan divisi" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+
+    <!-- Identitas Pasien -->
+    <div style="margin-top:40px; border-top:3px solid #f44336; padding-top:25px;">
+        <h2 style="color:#f44336; text-shadow:0 0 5px rgba(244,67,54,0.7); margin-bottom:10px;">Identitas Pasien</h2>
+
+        <label for="namaPasien" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Nama Pasien</label>
+        <input type="text" id="namaPasien" name="namaPasien" required placeholder="Masukkan nama pasien" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+
+        <label for="usia" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Usia</label>
+        <input type="number" id="usia" name="usia" min="0" required placeholder="Masukkan usia pasien" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+
+        <label for="jenisKelamin" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Jenis Kelamin</label>
+        <select id="jenisKelamin" name="jenisKelamin" required style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;">
+            <option value="" disabled selected>Pilih jenis kelamin</option>
+            <option value="Laki-laki">Laki-laki</option>
+            <option value="Perempuan">Perempuan</option>
+        </select>
+
+        <label for="pendidikanPekerjaan" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Pendidikan / Pekerjaan</label>
+        <input type="text" id="pendidikanPekerjaan" name="pendidikanPekerjaan" placeholder="Masukkan pendidikan / pekerjaan" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+
+        <label for="agamaSuku" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Agama / Suku</label>
+        <input type="text" id="agamaSuku" name="agamaSuku" placeholder="Masukkan agama / suku" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+
+        <label for="tanggalJamMasuk" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Tanggal & Jam Masuk</label>
+        <input type="datetime-local" id="tanggalJamMasuk" name="tanggalJamMasuk" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem;" />
+    </div>
+
+    <!-- Info Medis -->
+    <div style="margin-top:40px; border-top:3px solid #f44336; padding-top:25px;">
+        <h2 style="color:#f44336; text-shadow:0 0 5px rgba(244,67,54,0.7); margin-bottom:10px;">Info Medis</h2>
+
+        <label for="keluhanUtama" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Keluhan Utama</label>
+        <textarea id="keluhanUtama" name="keluhanUtama" placeholder="Masukkan keluhan utama pasien" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+
+        <label for="anamnesis" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Anamnesis</label>
+        <textarea id="anamnesis" name="anamnesis" placeholder="Masukkan anamnesis pasien" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+        <button type="button" onclick="fillTemplate('anamnesis')" style="margin-top:8px; background:#f44336; color:#fff; border:none; padding:8px 16px; font-size:0.9rem; font-weight:700; border-radius:8px; cursor:pointer; box-shadow:0 4px 8px rgba(244,67,54,0.5); transition:background-color 0.3s ease;">Template</button>
+
+        <label for="pemeriksaanFisik" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Pemeriksaan Fisik</label>
+        <textarea id="pemeriksaanFisik" name="pemeriksaanFisik" placeholder="Masukkan pemeriksaan fisik" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+        <button type="button" onclick="fillTemplate('pemeriksaanFisik')" style="margin-top:8px; background:#f44336; color:#fff; border:none; padding:8px 16px; font-size:0.9rem; font-weight:700; border-radius:8px; cursor:pointer; box-shadow:0 4px 8px rgba(244,67,54,0.5); transition:background-color 0.3s ease;">Template</button>
+
+        <label for="pemeriksaanLab" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Pemeriksaan Lab</label>
+        <textarea id="pemeriksaanLab" name="pemeriksaanLab" placeholder="Masukkan pemeriksaan lab" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+        <button type="button" onclick="fillTemplate('pemeriksaanLab')" style="margin-top:8px; background:#f44336; color:#fff; border:none; padding:8px 16px; font-size:0.9rem; font-weight:700; border-radius:8px; cursor:pointer; box-shadow:0 4px 8px rgba(244,67,54,0.5); transition:background-color 0.3s ease;">Template</button>
+
+        <label for="pemeriksaanRadiologi" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Pemeriksaan Radiologi</label>
+        <textarea id="pemeriksaanRadiologi" name="pemeriksaanRadiologi" placeholder="Masukkan pemeriksaan radiologi" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+        <button type="button" onclick="fillTemplate('pemeriksaanRadiologi')" style="margin-top:8px; background:#f44336; color:#fff; border:none; padding:8px 16px; font-size:0.9rem; font-weight:700; border-radius:8px; cursor:pointer; box-shadow:0 4px 8px rgba(244,67,54,0.5); transition:background-color 0.3s ease;">Template</button>
+
+        <label for="pemeriksaanLainnya" style="display:block; margin-top:20px; font-weight:700; font-size:1.1rem;">Pemeriksaan Lainnya</label>
+        <textarea id="pemeriksaanLainnya" name="pemeriksaanLainnya" placeholder="Masukkan pemeriksaan lainnya" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+        <button type="button" onclick="fillTemplate('pemeriksaanLainnya')" style="margin-top:8px; background:#f44336; color:#fff; border:none; padding:8px 16px; font-size:0.9rem; font-weight:700; border-radius:8px; cursor:pointer; box-shadow:0 4px 8px rgba(244,67,54,0.5); transition:background-color 0.3s ease;">Template</button>
+    </div>
+
+    <!-- Diagnosis dan Tatalaksana -->
+    <div style="margin-top:40px; border-top:3px solid #f44336; padding-top:25px;">
+        <h2 style="color:#f44336; text-shadow:0 0 5px rgba(244,67,54,0.7); margin-bottom:10px;">Diagnosis</h2>
+        <textarea id="diagnosis" name="diagnosis" placeholder="Masukkan diagnosis" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+
+        <h2 style="color:#f44336; text-shadow:0 0 5px rgba(244,67,54,0.7); margin-top:30px; margin-bottom:10px;">Tatalaksana</h2>
+        <textarea id="tatalaksana" name="tatalaksana" placeholder="Masukkan tatalaksana" style="width:100%; padding:12px 15px; margin-top:8px; border-radius:8px; border:none; background:#1e2f3a; color:#e0e6f0; box-shadow: inset 0 0 8px rgba(0,0,0,0.6); font-size:1rem; min-height:100px;"></textarea>
+    </div>
+
+    <button type="submit" style="margin-top:40px; background:#e53935; color:white; border:none; padding:15px 35px; font-size:1.2rem; font-weight:700; border-radius:12px; cursor:pointer; width:100%; box-shadow:0 6px 15px rgba(229,57,53,0.7); transition:background-color 0.3s ease;">Kirim Laporan</button>
+
+    <div id="result" style="margin-top:20px; color:#f44336; font-weight:bold; text-align:center;"></div>
+</form>
+
+<script>
+    function fillTemplate(fieldId) {
+        const templates = {
+            anamnesis: "Contoh template anamnesis:\n- Riwayat penyakit sebelumnya\n- Keluhan utama\n- Durasi keluhan\n- Faktor yang memperberat atau meringankan",
+            pemeriksaanFisik: "Contoh template pemeriksaan fisik:\n- Tanda vital: TD, Nadi, RR, Suhu\n- Pemeriksaan kepala dan leher\n- Pemeriksaan thoraks\n- Pemeriksaan abdomen\n- Pemeriksaan ekstremitas",
+            pemeriksaanLab: "Contoh template pemeriksaan lab:\n- Hemoglobin: ...\n- Leukosit: ...\n- Trombosit: ...\n- Pemeriksaan kimia darah\n- Pemeriksaan urin",
+            pemeriksaanRadiologi: "Contoh template pemeriksaan radiologi:\n- Foto thorax: ...\n- CT scan: ...\n- MRI: ...\n- Temuan penting",
+            pemeriksaanLainnya: "Contoh template pemeriksaan lainnya:\n- Pemeriksaan tambahan sesuai kebutuhan\n- Catatan khusus"
+        };
+
+        const textarea = document.getElementById(fieldId);
+        if (textarea) {
+            textarea.value = templates[fieldId];
+            textarea.focus();
+        }
+    }
+
+    const form = document.getElementById('laporanForm');
+    const resultDiv = document.getElementById('result');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const formData = new FormData(form);
+
+        fetch(form.action, {
+            method: 'POST',
+            body: formData
+        })
+        .then(response => response.json())
+        .then(data => {
+            if(data.result === 'success') {
+                resultDiv.innerHTML = 'Laporan berhasil dibuat. <a href="' + data.url + '" target="_blank" style="color:#fff; text-decoration:underline;">Buka Google Docs</a>';
+                form.reset();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            } else {
+                resultDiv.textContent = 'Error: ' + data.message;
+            }
+        })
+        .catch(err => {
+            resultDiv.textContent = 'Error: ' + err.message;
+        });
+    });
+</script>
